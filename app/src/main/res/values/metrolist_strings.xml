@@ -457,6 +457,17 @@
     <string name="slide">Slide</string>
     <string name="karaoke">Karaoke</string>
     <string name="apple_music_style">Apple Music</string>
+    <string name="apple_music">Apple Music</string>
+    <string name="apple_music_style_letter">Apple Music Style (Letter-by-letter)</string>
+    <string name="canvas_source_apple_music">Apple Music Canvas</string>
+    <string name="canvas_source_apple_music_desc">Use Apple Music as the source for Canvas animations</string>
+    <string name="canvas_source_auto">Auto</string>
+    <string name="canvas_source_auto_desc">Automatically select the best canvas source</string>
+    <string name="canvas_source_vivimusic">Vivi Music</string>
+    <string name="canvas_source_vivimusic_desc">Use Vivi Music as the canvas source</string>
+    <string name="apple_music_lyrics_blur">Apple Music Lyrics Blur</string>
+    <string name="apple_music_lyrics_blur_desc">Blurs the background when Apple Music style lyrics are active</string>
+    <string name="live_mesh">Live Mesh</string>
     <string name="album_art_for">Album art for %s</string>
     <string name="wrapped_total_albums_title">You\'ve listened to</string>
     <string name="wrapped_total_albums_subtitle">unique albums!</string>

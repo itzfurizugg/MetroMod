@@ -415,6 +415,7 @@ fun AppearanceSettings(
                     LyricsAnimationStyle.SLIDE -> stringResource(R.string.lyrics_animation_slide)
                     LyricsAnimationStyle.KARAOKE -> stringResource(R.string.lyrics_animation_karaoke)
                     LyricsAnimationStyle.APPLE -> stringResource(R.string.lyrics_animation_apple)
+                    LyricsAnimationStyle.APPLE_V2 -> stringResource(R.string.apple_music_style_letter)
                 }
             },
         )
@@ -581,6 +582,8 @@ fun AppearanceSettings(
                     PlayerBackgroundStyle.DEFAULT -> stringResource(R.string.follow_theme)
                     PlayerBackgroundStyle.GRADIENT -> stringResource(R.string.gradient)
                     PlayerBackgroundStyle.BLUR -> stringResource(R.string.player_background_blur)
+                    PlayerBackgroundStyle.APPLE_MUSIC -> stringResource(R.string.apple_music)
+                    PlayerBackgroundStyle.LIVE_MESH -> stringResource(R.string.live_mesh)
                 }
             },
         )

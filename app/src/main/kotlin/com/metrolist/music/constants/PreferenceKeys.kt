@@ -433,6 +433,17 @@ enum class PlayerBackgroundStyle {
     DEFAULT,
     GRADIENT,
     BLUR,
+    APPLE_MUSIC,
+    LIVE_MESH,
+}
+
+val CanvasSourceKey = stringPreferencesKey("canvasSource")
+val CanvasThumbnailAnimationKey = booleanPreferencesKey("canvasThumbnailAnimation")
+
+enum class CanvasSource {
+    AUTO,
+    APPLE_MUSIC,
+    VIVIMUSIC,
 }
 
 val TopSize = stringPreferencesKey("topSize")
@@ -482,6 +493,7 @@ enum class LyricsAnimationStyle {
     SLIDE,
     KARAOKE,
     APPLE,
+    APPLE_V2,
 }
 
 val LyricsTextSizeKey = floatPreferencesKey("lyricsTextSize")

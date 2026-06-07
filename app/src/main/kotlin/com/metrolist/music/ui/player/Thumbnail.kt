@@ -80,6 +80,9 @@ import com.metrolist.music.constants.PlayerHorizontalPadding
 import com.metrolist.music.constants.SeekExtraSeconds
 import com.metrolist.music.constants.SwipeThumbnailKey
 import com.metrolist.music.constants.ThumbnailCornerRadius
+import com.metrolist.music.constants.CanvasSource
+import com.metrolist.music.constants.CanvasSourceKey
+import com.metrolist.music.constants.CanvasThumbnailAnimationKey
 import com.metrolist.music.listentogether.RoomRole
 import com.metrolist.music.ui.component.CastButton
 import com.metrolist.music.utils.rememberEnumPreference
@@ -569,10 +572,29 @@ private fun ThumbnailItem(
                     item.mediaMetadata.artworkUri?.toString()
                 }
 
-                ThumbnailImage(
-                    artworkUri = artworkUriToUse,
-                    cropArtwork = cropAlbumArt
-                )
+                val enableCanvas by rememberPreference(CanvasThumbnailAnimationKey, true)
+                val canvasSource by rememberEnumPreference(CanvasSourceKey, defaultValue = CanvasSource.AUTO)
+                val isCurrentSong = item.mediaId == currentMediaId
+
+                if (enableCanvas && isCurrentSong) {
+                    CanvasArtworkPlayer(
+                        mediaItem = item,
+                        source = canvasSource,
+                        modifier = Modifier.fillMaxSize(),
+                        contentScale = if (cropAlbumArt) ContentScale.Crop else ContentScale.Fit,
+                        fallback = {
+                            ThumbnailImage(
+                                artworkUri = artworkUriToUse,
+                                cropArtwork = cropAlbumArt
+                            )
+                        }
+                    )
+                } else {
+                    ThumbnailImage(
+                        artworkUri = artworkUriToUse,
+                        cropArtwork = cropAlbumArt
+                    )
+                }
             }
             
             // Cast button at top-right corner of thumbnail
